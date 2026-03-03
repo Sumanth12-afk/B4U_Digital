@@ -1,0 +1,45 @@
+.scroll-stack {
+    position: relative;
+    width: 100%;
+}
+
+.scroll-stack__section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+.scroll-stack__inner {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    will-change: transform;
+    transform-origin: center center;
+    display: flex;
+    align-items: center;
+}
+
+.scroll-stack__overlay {
+    position: absolute;
+    inset: 0;
+    background: #000;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* ---- Disabled (mobile / reduced motion) ---- */
+.scroll-stack--disabled .scroll-stack__section {
+    min-height: auto;
+}
+
+.scroll-stack--disabled .scroll-stack__inner {
+    min-height: auto;
+    will-change: auto;
+}
+
+.scroll-stack--disabled .scroll-stack__overlay {
+    display: none;
+}

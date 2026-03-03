@@ -1,0 +1,18 @@
+.scroll-reveal {
+    margin: 0;
+    font-weight: inherit;
+}
+
+.scroll-reveal-text {
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 4vw, 3rem);
+    line-height: 1.4;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    max-width: none;
+}
+
+.scroll-reveal-word {
+    display: inline-block;
+    will-change: opacity, filter;
+}

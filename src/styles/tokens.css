@@ -1,0 +1,113 @@
+/* ============================================
+   B4U Digital — Design Tokens
+   ============================================ */
+
+:root {
+    /* ---- Spacing (8px base) ---- */
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 32px;
+    --space-lg: 64px;
+    --space-xl: 96px;
+    --space-2xl: 128px;
+    --space-3xl: 160px;
+
+    /* ---- Color ---- */
+    --color-bg: #0C0C0C;
+    --color-bg-elevated: #141414;
+    --color-bg-invert: #F5F2ED;
+    --color-text: #E8E4DF;
+    --color-text-muted: #8A8580;
+    --color-text-invert: #1A1A1A;
+    --color-accent: #D4FF00;
+    --color-border: rgba(255, 255, 255, 0.08);
+
+    /* ---- Typography ---- */
+    --font-display: "Syne", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, -apple-system, sans-serif;
+    --font-accent: "Playfair Display", Georgia, serif;
+    --font-mono: "JetBrains Mono", monospace;
+
+    /* ---- Type Scale (Desktop) ---- */
+    --type-hero-size: 80px;
+    --type-hero-weight: 700;
+    --type-hero-lh: 88px;
+    --type-hero-ls: -0.03em;
+
+    --type-h1-size: 56px;
+    --type-h1-weight: 600;
+    --type-h1-lh: 64px;
+    --type-h1-ls: -0.025em;
+
+    --type-h2-size: 40px;
+    --type-h2-weight: 600;
+    --type-h2-lh: 48px;
+    --type-h2-ls: -0.02em;
+
+    --type-h3-size: 28px;
+    --type-h3-weight: 500;
+    --type-h3-lh: 36px;
+    --type-h3-ls: -0.015em;
+
+    --type-body-size: 17px;
+    --type-body-weight: 400;
+    --type-body-lh: 28px;
+    --type-body-ls: 0;
+
+    --type-body-sm-size: 14px;
+    --type-body-sm-weight: 400;
+    --type-body-sm-lh: 22px;
+    --type-body-sm-ls: 0.005em;
+
+    --type-overline-size: 12px;
+    --type-overline-weight: 600;
+    --type-overline-lh: 16px;
+    --type-overline-ls: 0.08em;
+
+    /* ---- Layout ---- */
+    --content-max-width: 1280px;
+    --content-wide-max-width: 1440px;
+    --gutter-mobile: 24px;
+    --gutter-tablet: 48px;
+    --gutter-desktop: 64px;
+
+    /* ---- Easing ---- */
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+    --ease-in: cubic-bezier(0.55, 0.085, 0.68, 0.53);
+
+    /* ---- Timing ---- */
+    --duration-micro: 180ms;
+    --duration-standard: 450ms;
+    --duration-macro: 800ms;
+
+    /* ---- Borders ---- */
+    --radius-sm: 4px;
+    --radius-none: 0px;
+}
+
+/* ---- Tablet ---- */
+@media (max-width: 1024px) {
+    :root {
+        --type-hero-size: 60px;
+        --type-hero-lh: 68px;
+        --type-h1-size: 44px;
+        --type-h1-lh: 52px;
+        --type-h2-size: 32px;
+        --type-h2-lh: 40px;
+    }
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 640px) {
+    :root {
+        --type-hero-size: 44px;
+        --type-hero-lh: 52px;
+        --type-h1-size: 36px;
+        --type-h1-lh: 44px;
+        --type-h2-size: 28px;
+        --type-h2-lh: 36px;
+        --type-h3-size: 22px;
+        --type-h3-lh: 30px;
+    }
+}
